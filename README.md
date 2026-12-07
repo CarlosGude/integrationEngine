@@ -46,6 +46,8 @@ IntegrationEngine is a poor fit when an API needs a highly stateful SDK, protoco
 
 Integrations tend to accumulate their own ad-hoc HTTP client, their own way of attaching auth, and their own untyped response handling, repeated slightly differently for every external API a project talks to. That inconsistency shows up as duplicated token logic, DTOs that drift from what the API actually returns, and observability that exists for some integrations and not others. This bundle grew out of exactly that pattern in a production integration, not from a speculative design exercise. The response is a small, uniform contract — Action, Mapper, Response — so every integration looks like every other one and can be tested in isolation.
 
+In short, this project is **pain based developed**: every feature exists because a real integration hurt without it, never because it might be useful someday.
+
 ## Install
 
 ```bash
