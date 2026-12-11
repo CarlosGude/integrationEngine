@@ -243,6 +243,7 @@ export default {
         { title: 'Webhooks', desc: 'Webhooks autenticados e idempotencia propiedad de la aplicación', href: 'https://github.com/CarlosGude/integrationEngine/blob/main/docs/webhook.md' },
     ],
     wikiBtn:     'Explorar documentación →',
+    wikiDiagramsBtn: 'Diagramas interactivos de arquitectura →',
 
     // Alternatives section
     altEyebrow: '¿No sabes qué herramienta usar?',

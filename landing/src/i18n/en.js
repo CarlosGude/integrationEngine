@@ -243,6 +243,7 @@ export default {
         { title: 'Webhooks', desc: 'Authenticated inbound webhooks and application-owned idempotency', href: 'https://github.com/CarlosGude/integrationEngine/blob/main/docs/webhook.md' },
     ],
     wikiBtn:     'Browse documentation →',
+    wikiDiagramsBtn: 'Interactive architecture diagrams →',
 
     // Alternatives section
     altEyebrow: 'Not sure which tool?',

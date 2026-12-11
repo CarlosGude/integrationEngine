@@ -949,8 +949,9 @@ MyApi/
     <div class="wiki-features feature-grid">
       ${t.wikiFeatures.map(f => `<a href="${f.href}" target="_blank" rel="noopener" style="text-decoration: none; color: inherit; display: block;">📚 <strong>${f.title}</strong><br/><small>${f.desc}</small></a>`).join('')}
     </div>
-    <div style="margin-top: 2.5rem; text-align: center;">
+    <div style="margin-top: 2.5rem; display: flex; gap: .75rem; justify-content: center; flex-wrap: wrap;">
       <a href="https://github.com/CarlosGude/integrationEngine/wiki" target="_blank" rel="noopener" class="btn-primary">${t.wikiBtn}</a>
+      <a href="/diagrams/${lang}/overview.html" target="_blank" rel="noopener" class="btn-outline">${t.wikiDiagramsBtn}</a>
     </div>
   </div>
 </section>
